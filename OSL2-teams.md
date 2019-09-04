@@ -26,11 +26,11 @@ Table 8 - Team OIL BUSTERS
 Table 9 - Changing Seas
 * Coaching needed: Tim, Pascal
 
-Table 14 PyFish
+Table 13 - PyFish
 * [Description of the app]
 * Coach needed: Human Activities, Chemistry, ICES
 
-Table 14
+Table 14 - OCEAN WIZARDS
 * [Description of the app]
 * Coach needed: Human Activities
 
