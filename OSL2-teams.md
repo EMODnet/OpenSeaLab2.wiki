@@ -23,6 +23,9 @@ Table 8 - Team OIL BUSTERS
 5. Alexader Galstyan
 6. Luka Riester
 
+Table 9 - Changing Seas
+* Coaching needed: Tim, Pascal
+
 Table 14 PyFish
 * [Description of the app]
 * Coach needed: Human Activities, Chemistry, ICES
