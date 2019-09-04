@@ -6,8 +6,10 @@
 1. [Team members (up to 5)]
 
 ...
+Table 3 - BYTE BEAR
+* [Description of the app]
 
-Table 4 - Team ILVO
+Table 4 - ILVO
 * [Description of the app]
 1. Wim Allegaert
 2. Bart Vanelslander
