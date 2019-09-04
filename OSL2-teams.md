@@ -45,7 +45,7 @@ Table 17 - I-FISH
 3. Ömer Tiryakioğlu 
 4. Alper Memİş
 
-Table 19
+Table 19 - Ocean Ecology
 * [Description of the app]
 * Coach needed: Physics
 
