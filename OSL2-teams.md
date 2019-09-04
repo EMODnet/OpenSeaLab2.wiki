@@ -31,7 +31,7 @@
 1. Laurent
 
 ### Table 6 - ZEBRA MUSCLE
-* Description:
+* Description: Best spots to discharge ballast waters (related invasive species)
 * Data needed: Invasive species, Sea currents, Vessel data
 * Coaching needed: Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
 1. João Fernandes
@@ -97,7 +97,7 @@
 4. Chris ..?
 
 ### Table 16 - FINDING DEMO
-* Description:
+* Description: List of possible invasive species that divers could observe at a specific location
 * Coaching needed: EMODnet Physics, EMODnet Biology
 1. Ruben Perez Perez
 2. Pieter Provoost
