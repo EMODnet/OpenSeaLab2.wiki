@@ -18,7 +18,7 @@ Table 4 - ILVO
 3. Kevin Decoster
 4. Brahim Al Farisi
 
-Table 8 - Team OIL BUSTERS
+Table 8 - OIL BUSTERS
 * [Description of the app]
 1. Sergey Oreshkov
 2. Claudia Meneses
