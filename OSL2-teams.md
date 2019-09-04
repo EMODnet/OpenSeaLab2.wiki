@@ -6,6 +6,8 @@
 1. [Team members (up to 5)]
 
 ...
+
+
 Table 3 - BYTE BEAR
 * [Description of the app]
 
