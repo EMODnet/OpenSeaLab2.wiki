@@ -42,6 +42,11 @@ Table 19
 * [Description of the app]
 * Coach needed: Physics
 
-
+Table 17 - I-FISH
+* [Description of the app]
+1. Macit Gençer
+2. Nazli Kasapoglu
+3. Ömer Tiryakioğlu 
+4. Alper Memİş
 
 
