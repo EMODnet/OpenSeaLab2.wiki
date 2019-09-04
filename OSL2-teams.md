@@ -18,9 +18,6 @@ Table 3 - BYTE BEAR
 4. Jack
 5. Kanwal
 
-
-
-
 Table 4 - ILVO
 * [Description of the app]
 * ICES
@@ -33,8 +30,22 @@ Table 5 - TEAM 4
 * [Description of the app]
 1. Laurent
 
+Table 6 - ZEBRA MUSCLE
+* [Description of the app]
+* Invasive species & Sea currents & Vessel data
+* Copernicus/ EMODnet Biology/ Physics/ / Human Activities/ Global Fishing Watch
+1. Joao
+2. Erik
+3. Eddie
+4. Adrian
+
+
+
+
 Table 8 - OIL BUSTERS
 * [Description of the app]
+* Sentinel I/ SAR / AIS data
+* Copernicus
 1. Sergey Oreshkov
 2. Claudia Meneses
 3. Stanley Nmor
