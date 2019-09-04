@@ -1,15 +1,14 @@
 # Overview of OSL2 teams
 
-**Table 1**
-* [Description of the app]
-* [Coaching needed]
+### Table 1
+* Description:
+* Coaching needed:
 1. [Team members (up to 5)]
-
 ...
 
 
 ### Table 2?3? - BYTE BEAR
-* [Description of the app]
+* Description:
 * Data needed: Arctic region/ Temperature data
 * Coaching needed: EMODnet Physics/ Copernicus
 1. Felipe Amorim
