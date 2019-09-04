@@ -1,7 +1,8 @@
 # Overview of OSL2 teams
 
-Team 1
+**Table 1**
 * [Description of the app]
+* [Coaching needed]
 1. [Team members (up to 5)]
 
 ...
@@ -21,6 +22,10 @@ Table 8 - Team OIL BUSTERS
 4. Ayeshya Herath
 5. Alexader Galstyan
 6. Luka Riester
+
+Table 14 PyFish
+* [Description of the app]
+* Coach needed: Human Activities, Chemistry, ICES
 
 Table 14
 * [Description of the app]
