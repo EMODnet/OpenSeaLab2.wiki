@@ -30,8 +30,11 @@ Table 8 - OIL BUSTERS
 5. Alexader Galstyan
 6. Luka Riester
 
-Table 9 - Changing Seas
+Table 9 - OCEAN EXPLORER
 * Coaching needed: Tim, Pascal
+
+Table 10/11 - DIGITAL TWIN NORTH SEA (MSP)
+* [Description of the app]
 
 Table 13 - PyFish
 * [Description of the app]
@@ -41,7 +44,7 @@ Table 14 - OCEAN WIZARDS
 * [Description of the app]
 * Coach needed: Human Activities
 
-Table 16 - Finding Nemo
+Table 16 - FINDING DEMO
 * [Description of the app]
 * Coach needed: Physics
 
@@ -56,5 +59,7 @@ Table 19 - Ocean Ecology
 * [Description of the app]
 * Coach needed: Physics
 
+Table 20 - OVERLOAD
+* [Description of the app]
 
 
