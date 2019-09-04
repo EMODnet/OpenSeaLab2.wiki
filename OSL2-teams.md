@@ -1,8 +1,10 @@
 # Overview of OSL2 teams
 
 Team 1
-<Idea of the app>
-<Team members(5)>
+* [Description of the app]
+1. [Team members (up to 5)]
+
+...
 
 
 
