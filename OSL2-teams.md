@@ -10,8 +10,8 @@
 
 Table 3 - BYTE BEAR
 * [Description of the app]
-* Arctic region
-* EMODnet Physics/ Copernicus
+* Data needed: Arctic region/ Temperature data
+* Coaching needed: EMODnet Physics/ Copernicus
 1. Felipe
 2. Marlen
 3. Elle
@@ -20,7 +20,7 @@ Table 3 - BYTE BEAR
 
 Table 4 - ILVO
 * [Description of the app]
-* ICES
+* Coaching needed: ICES
 1. Wim Allegaert
 2. Bart Vanelslander
 3. Kevin Decoster
@@ -32,20 +32,18 @@ Table 5 - TEAM 4
 
 Table 6 - ZEBRA MUSCLE
 * [Description of the app]
-* Invasive species & Sea currents & Vessel data
-* Copernicus/ EMODnet Biology/ Physics/ / Human Activities/ Global Fishing Watch
+* Data needed: Invasive species, Sea currents, Vessel data
+* Coaching needed: Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
 1. Joao
 2. Erik
 3. Eddie
 4. Adrian
 
 
-
-
 Table 8 - OIL BUSTERS
 * [Description of the app]
-* Sentinel I/ SAR / AIS data
-* Copernicus
+* Data needed: Sentinel I / SAR / AIS
+* Coaching needed: Copernicus / Global Fishing Watch / EMODnet Human Activities
 1. Sergey Oreshkov
 2. Claudia Meneses
 3. Stanley Nmor
@@ -54,22 +52,24 @@ Table 8 - OIL BUSTERS
 6. Luka Riester
 
 Table 9 - OCEAN EXPLORER
-* Coaching needed: Tim, Pascal
+* [Description of the app]
+* Data needed: Ocean Literacy
+* Coaching needed: EMODnet Secretariat (EAS)
 
 Table 10/11 - DIGITAL TWIN NORTH SEA (MSP)
 * [Description of the app]
 
 Table 13 - PyFish
 * [Description of the app]
-* Coach needed: Human Activities, Chemistry, ICES
+* Coaching needed: EMODnet Human Activities, Chemistry / ICES
 
 Table 14 - OCEAN WIZARDS
 * [Description of the app]
-* Coach needed: Human Activities
+* Coaching needed: EMODnet Human Activities
 
 Table 16 - FINDING DEMO
 * [Description of the app]
-* Coach needed: Physics
+* Coaching needed: EMODnet Physics
 
 Table 17 - I-FISH
 * [Description of the app]
@@ -80,9 +80,9 @@ Table 17 - I-FISH
 
 Table 19 - Ocean Ecology
 * [Description of the app]
-* Coach needed: Physics
+* Coaching needed: EMODnet Physics
 
 Table 20 - OVERLAP
 * [Description of the app]
-* EMODnet Seabed Habitats/ Bathymetry/ Human Activities
+* Coaching needed: EMODnet Seabed Habitats/ Bathymetry/ Human Activities
 
