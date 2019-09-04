@@ -22,6 +22,18 @@ Table 8 - Team OIL BUSTERS
 5. Alexader Galstyan
 6. Luka Riester
 
+Table 14
+* [Description of the app]
+* Coach needed: Human Activities
+
+Table 16 - Finding Nemo
+* [Description of the app]
+* Coach needed: Physics
+
+Table 19
+* [Description of the app]
+* Coach needed: Physics
+
 
 
 
