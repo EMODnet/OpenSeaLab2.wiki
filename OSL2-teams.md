@@ -6,5 +6,22 @@ Team 1
 
 ...
 
+Table 4 - Team ILVO
+* [Description of the app]
+1. Wim Allegaert
+2. Bart Vanelslander
+3. Kevin Decoster
+4. Brahim Al Farisi
+
+Table 8 - Team OIL BUSTERS
+* [Description of the app]
+1. Sergey Oreshkov
+2. Claudia Meneses
+3. Stanley Nmor
+4. Ayeshya Herath
+5. Alexader Galstyan
+6. Luka Riester
+
+
 
 
