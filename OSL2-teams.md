@@ -108,7 +108,7 @@ Table 19 - Ocean Ecology
 * [Description of the app]
 * Coaching needed: EMODnet Physics
 1. Paul
-2. ELliot
+2. Elliot
 3. Joe
 
 Table 20 - OVERLAP
