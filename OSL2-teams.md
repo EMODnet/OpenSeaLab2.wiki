@@ -19,7 +19,7 @@
 5. Kanwal Shahzadi
 
 ### Table 4 - ILVO
-* [Description of the app]
+* Description:
 * Coaching needed: ICES
 1. Wim Allegaert
 2. Bart Vanelslander
@@ -27,11 +27,12 @@
 4. Brahim Al Farisi
 
 ### Table 5 - TEAM 4
-* [Description of the app]
+* Description:
+* Coaching needed:
 1. Laurent
 
 ### Table 6 - ZEBRA MUSCLE
-* [Description of the app]
+* Description:
 * Data needed: Invasive species, Sea currents, Vessel data
 * Coaching needed: Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
 1. João Fernandes
@@ -40,7 +41,7 @@
 4. Adrian Bumann
 
 ### Table 7 - OVERLAP
-* [Description of the app]
+* Description:
 * Data needed: 
 * Coaching needed: 
 1. Inne Withouck
@@ -50,7 +51,7 @@
 5. Michiel Matthijs
 
 ### Table 8 - OIL BUSTERS
-* [Description of the app]
+* Description:
 * Data needed: Sentinel I / SAR / AIS
 * Coaching needed: Copernicus / Global Fishing Watch / EMODnet Human Activities
 1. Sergey Oreshkov
@@ -61,12 +62,13 @@
 6. Luka Riester
 
 ### Table 9 - OCEAN EXPLORER
-* [Description of the app]
+* Description:
 * Data needed: Ocean Literacy
 * Coaching needed: EMODnet Secretariat (EAS)
 
 ### Table 10/11 - DIGITAL TWIN NORTH SEA (MSP)
-* [Description of the app]
+* Description:
+* Coaching needed:
 1. Josefine Wilms
 2. Kevin Hutchinson
 3. Wilco Boode
@@ -79,7 +81,7 @@
 10. Robyn Gwee
 
 ### Table 13 - PyFish
-* [Description of the app]
+* Description:
 * Coaching needed: EMODnet Human Activities, Chemistry / ICES
 1. Thomas Gardner
 2. Edward Clark
@@ -88,7 +90,7 @@
 5. Evgeny Ivanov
 
 ### Table 14 - OCEAN WIZARDS
-* [Description of the app]
+* Description:
 * Coaching needed: EMODnet Human Activities
 1. Gizem Poffyn
 2. Lisanne van Harten
@@ -96,7 +98,7 @@
 4. Chris ..?
 
 ### Table 16 - FINDING DEMO
-* [Description of the app]
+* Description:
 * Coaching needed: EMODnet Physics, EMODnet Biology
 1. Ruben Perez Perez
 2. Pieter Provoost
@@ -104,21 +106,22 @@
 4. Jonas Lescroart
 5. Jelle Rondelez
 
-###Table 17 - I-FISH
-* [Description of the app]
+### Table 17 - I-FISH
+* Description:
+* Coaching needed:
 1. Macit Gençer
 2. Nazli Kasapoglu
 3. Ömer Tiryakioğlu 
 4. Alper Memİş
 
 ### Table 19 - Ocean Ecology
-* [Description of the app]
+* Description:
 * Coaching needed: EMODnet Physics
 1. Paul Williams
 2. Elliot Carter
 3. Joe Turner 
 
 ### Table 20 - OVERLAP
-* [Description of the app]
+* Description:
 * Coaching needed: EMODnet Seabed Habitats/ Bathymetry/ Human Activities
 
