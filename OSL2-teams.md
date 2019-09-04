@@ -10,9 +10,20 @@
 
 Table 3 - BYTE BEAR
 * [Description of the app]
+* Arctic region
+* EMODnet Physics/ Copernicus
+1. Felipe
+2. Marlen
+3. Elle
+4. Jack
+5. Kanwal
+
+
+
 
 Table 4 - ILVO
 * [Description of the app]
+* ICES
 1. Wim Allegaert
 2. Bart Vanelslander
 3. Kevin Decoster
@@ -20,6 +31,7 @@ Table 4 - ILVO
 
 Table 5 - TEAM 4
 * [Description of the app]
+1. Laurent
 
 Table 8 - OIL BUSTERS
 * [Description of the app]
@@ -59,7 +71,7 @@ Table 19 - Ocean Ecology
 * [Description of the app]
 * Coach needed: Physics
 
-Table 20 - OVERLOAD
+Table 20 - OVERLAP
 * [Description of the app]
-
+* EMODnet Seabed Habitats/ Bathymetry/ Human Activities
 
