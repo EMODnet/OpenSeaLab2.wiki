@@ -42,7 +42,7 @@
 ### Table 7 - OVERLAP
 * Description:
 * Data needed: 
-* Coaching needed: 
+* Coaching needed: EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
 1. Inne Withouck
 2. Johanne Vad
 3. Håvard Holm
@@ -118,9 +118,4 @@
 * Coaching needed: EMODnet Physics
 1. Paul Williams
 2. Elliot Carter
-3. Joe Turner 
-
-### Table 20 - OVERLAP
-* Description:
-* Coaching needed: EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
-
+3. Joe Turner
