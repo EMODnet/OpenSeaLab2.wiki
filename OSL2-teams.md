@@ -56,32 +56,41 @@
 * **Description:** Algortihm to find oil spills from satellite images. Two main improvements to current solutions: open and update model algorithm
 * **Data needed:** Sentinel I / SAR / AIS
 * **Coaching needed:** Copernicus / Global Fishing Watch / EMODnet Human Activities
-1. Sergey Oreshkov
-2. Claudia Meneses
-3. Stanley Nmor
-4. Ayeshya Herath
-5. Alexader Galstyan
-6. Luka Riester
+1. Claudia Meneses Moreno
+2. Luka, Riester
+3. Sergey Oreshkov
+4. Stanley Nmor
+5. Udari Ayeshya Herath Mudiyanselage
+6. Alexander, Galstyan
 
-### Table 9 - OCEAN EXPLORER / Changing Seas
-* Description: 4D augmented reality app to educate and empower people. Based on time series data (i.e. what whould happen if you do not recycle, protect species, ...)
-* Data needed: Ocean Literacy
-* Coaching needed: EMODnet Secretariat (EAS), Biology
-1. Vicki O'Donnell
+### Table 9 - CHANGING SEAS
+* **Description:** Visual augmented reality tool, geolocated, shows historical evolution of the place (e.g. sea level rise, species decline)
+* **Data needed:** Ocean Literacy
+* **Coaching needed:** EMODnet Secretariat (EAS), Biology
+1. Liudmila Vanina-Dart
+2. Nikola Pichler
+3. Noirin Burke
+4. Rita Meireles de Castro
+5. Tony Dart
+6. Vicki O'Donnell
 
-### Table 10/11 - DIGITAL TWIN NORTH SEA (MSP)
-* Description:
-* Coaching needed:
-1. Josefine Wilms
-2. Kevin Hutchinson
-3. Wilco Boode
-4. Magali Gonçalves
+### Table 10 - DIGITAL TWIN NORTH SEA I (MSP)
+* **Description:** Suitability maps for wind farms; visualisation on how much energy would be produced.
+* **Coaching needed:**
+1. Joan Staeb
+2. Jordan Maduro
+3. Kevin Hutchinson
+4. Magali, Goncalves
+5. Wilco Boode
+
+### Table 11 - DIGITAL TWIN NORTH SEA II (MSP)
+* **Description:** 3d Visualisation tool (added feature to MSP game) for windfarm (also underwater)
+* **Coaching needed:**
+1. Joris Bolwerk 
+2. Josefine Wilms
+3. Petra Jeurissen
+4. Robyn Gwee
 5. Thiviya Nair
-6. Jordan Maduro
-7. Joan Staeb
-8. Joris Bolwerk
-9. Petra Jeurissen
-10. Robyn Gwee
 
 ### Table 13 - PyFish
 * Description:
@@ -93,8 +102,8 @@
 5. Evgeny Ivanov
 
 ### Table 14 - OCEAN WIZARDS
-* Description: Correlate species occurrence with vessel tracks (...)
-* Coaching needed: EMODnet Human Activities, Biology
+* Description:
+* Coaching needed: EMODnet Human Activities
 1. Gizem Poffyn
 2. Lisanne van Harten
 3. Tomasz Sapalski
@@ -110,7 +119,7 @@
 5. Jelle Rondelez
 
 ### Table 17 - I-FISH
-* Description: Predict fish species presence per regional sea, by using AI on existing occurrence records 
+* Description:
 * Coaching needed:
 1. Macit Gençer
 2. Nazli Kasapoglu
