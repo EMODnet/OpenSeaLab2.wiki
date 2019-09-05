@@ -26,7 +26,7 @@
 4. Wim Allegaert
 
 ### Table 5 - TEAM 4
-* **Description: **Awareness of fish consumption through key species: status of stock, is it local? species that are more often fished illegally.
+* **Description:** Awareness of fish consumption through key species: status of stock, is it local? species that are more often fished illegally.
 * **Coaching needed:** ICES
 1. David Currie
 2. Ibrahim Umar
@@ -43,9 +43,9 @@
 4. João Fernandes
 
 ### Table 7 - OVERLAP
-* Description: Model to predict the benthos changes on a site when building a windfarm or aquaculture site based on comparison with existing sites with similar parameters (depht, temperature...)
-* Data needed: 
-* Coaching needed: EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
+* **Description:** Model to predict the benthos changes on a site when building a windfarm or aquaculture site based on comparison with existing sites with similar parameters (depht, temperature...)
+* **Data needed:** 
+* **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
 1. Inne Withouck
 2. Johanne Vad
 3. Håvard Holm
@@ -53,9 +53,9 @@
 5. Michiel Matthijs
 
 ### Table 8 - OIL BUSTERS
-* Description:
-* Data needed: Sentinel I / SAR / AIS
-* Coaching needed: Copernicus / Global Fishing Watch / EMODnet Human Activities
+* **Description:** Algortihm to find oil spills from satellite images. Two main improvements to current solutions: open and update model algorithm
+* **Data needed:** Sentinel I / SAR / AIS
+* **Coaching needed:** Copernicus / Global Fishing Watch / EMODnet Human Activities
 1. Sergey Oreshkov
 2. Claudia Meneses
 3. Stanley Nmor
