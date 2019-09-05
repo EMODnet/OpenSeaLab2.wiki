@@ -122,5 +122,5 @@
 
 ### Table 20 - OVERLAP
 * Description:
-* Coaching needed: EMODnet Seabed Habitats/ Bathymetry/ Human Activities
+* Coaching needed: EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
 
