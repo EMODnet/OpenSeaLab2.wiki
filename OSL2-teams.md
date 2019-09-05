@@ -40,7 +40,7 @@
 4. Adrian Bumann
 
 ### Table 7 - OVERLAP
-* Description:
+* Description: Model to predict the benthos changes on a site when building a windfarm or aquaculture site based on comparison with existing sites with similar parameters (depht, temperature...)
 * Data needed: 
 * Coaching needed: EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
 1. Inne Withouck
