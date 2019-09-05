@@ -18,7 +18,7 @@
 5. Kanwal Shahzadi
 
 ### Table 4 - ILVO
-* Description: Geoviewer to show stock assessment figures 
+* Description: Fish stock status visualisation
 * Coaching needed: ICES, EMODnet Human activities
 1. Wim Allegaert
 2. Bart Vanelslander
