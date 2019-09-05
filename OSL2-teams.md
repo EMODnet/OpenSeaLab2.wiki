@@ -7,15 +7,15 @@
 ...
 
 
-### Table 2?3? - BYTE BEAR
+### Table 3 - BYTE BEAR
 * Description:
 * Data needed: Arctic region/ Temperature data
 * Coaching needed: EMODnet Physics/ Copernicus
-1. Felipe Amorim
-2. Marlen Kolbe
-3. Elle Wibisono
-4. Jack Farley
-5. Kanwal Shahzadi
+- Elle Wibisono
+- Felipe, de Luca Lopes de Amorim 
+- Jack, Farley
+- Kanwal Shahzadi 
+- Marlen, Kolbe
 
 ### Table 4 - ILVO
 * Description: Fish stock status visualisation
