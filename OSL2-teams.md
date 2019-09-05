@@ -19,7 +19,7 @@
 
 ### Table 4 - ILVO
 * Description:
-* Coaching needed: ICES
+* Coaching needed: ICES, EMODnet Human activities
 1. Wim Allegaert
 2. Bart Vanelslander
 3. Kevin Decoster
