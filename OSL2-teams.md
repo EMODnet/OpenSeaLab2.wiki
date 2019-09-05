@@ -1,12 +1,5 @@
 # Overview of OSL2 teams
 
-### Table 1
-* Description:
-* Coaching needed:
-1. [Team members (up to 5)]
-...
-
-
 ### Table 3 - BYTE BEAR
 * **Description:** Visualisation of polar bear and how the impact of your daily activities influence its life of polar bear, for example today you took the car, as a symbol of other species (polar bear as prototype).
 * **Data needed:** Arctic region/ Temperature data
