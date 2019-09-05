@@ -8,9 +8,9 @@
 
 
 ### Table 3 - BYTE BEAR
-* Description: Visualisation of polar bear and how the impact of your daily activities influence its life of polar bear, for example today you took the car, as a symbol of other species (polar bear as prototype).
-* Data needed: Arctic region/ Temperature data
-* Coaching needed: EMODnet Physics/ Copernicus
+* **Description:** Visualisation of polar bear and how the impact of your daily activities influence its life of polar bear, for example today you took the car, as a symbol of other species (polar bear as prototype).
+* **Data needed:** Arctic region/ Temperature data
+* **Coaching needed:** EMODnet Physics/ Copernicus
 1. Elle Wibisono
 2. Felipe, de Luca Lopes de Amorim 
 3. Jack, Farley
@@ -18,12 +18,12 @@
 5. Marlen, Kolbe
 
 ### Table 4 - ILVO
-* Description: Fish stock status visualisation
-* Coaching needed: ICES, EMODnet Human activities
-1. Wim Allegaert
-2. Bart Vanelslander
+* **Description:** Show wider public information about stock status (multispecies / all years, status with traffic light colouring)
+* **Coaching needed:** ICES, EMODnet Human activities
+1. Bart Vanelslander
+2. Brahim Al Farisi
 3. Kevin Decoster
-4. Brahim Al Farisi
+4. Wim Allegaert
 
 ### Table 5 - TEAM 4
 * Description:
