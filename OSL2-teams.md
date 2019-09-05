@@ -11,11 +11,11 @@
 * Description:
 * Data needed: Arctic region/ Temperature data
 * Coaching needed: EMODnet Physics/ Copernicus
-- Elle Wibisono
-- Felipe, de Luca Lopes de Amorim 
-- Jack, Farley
-- Kanwal Shahzadi 
-- Marlen, Kolbe
+1. Elle Wibisono
+2. Felipe, de Luca Lopes de Amorim 
+3. Jack, Farley
+4. Kanwal Shahzadi 
+5. Marlen, Kolbe
 
 ### Table 4 - ILVO
 * Description: Fish stock status visualisation
