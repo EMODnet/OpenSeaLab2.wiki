@@ -60,10 +60,11 @@
 5. Alexader Galstyan
 6. Luka Riester
 
-### Table 9 - OCEAN EXPLORER
-* Description:
+### Table 9 - OCEAN EXPLORER / Changing Seas
+* Description: 4D augmented reality app to educate and empower people. Based on time series data (i.e. what whould happen if you do not recycle, protect species, ...)
 * Data needed: Ocean Literacy
-* Coaching needed: EMODnet Secretariat (EAS)
+* Coaching needed: EMODnet Secretariat (EAS), Biology
+1. Vicki O'Donnell
 
 ### Table 10/11 - DIGITAL TWIN NORTH SEA (MSP)
 * Description:
