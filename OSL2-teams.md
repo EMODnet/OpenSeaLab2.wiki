@@ -93,8 +93,8 @@
 5. Evgeny Ivanov
 
 ### Table 14 - OCEAN WIZARDS
-* Description:
-* Coaching needed: EMODnet Human Activities
+* Description: Correlate species occurrence with vessel tracks (...)
+* Coaching needed: EMODnet Human Activities, Biology
 1. Gizem Poffyn
 2. Lisanne van Harten
 3. Tomasz Sapalski
@@ -110,7 +110,7 @@
 5. Jelle Rondelez
 
 ### Table 17 - I-FISH
-* Description:
+* Description: Predict fish species presence per regional sea, by using AI on existing occurrence records 
 * Coaching needed:
 1. Macit Gençer
 2. Nazli Kasapoglu
