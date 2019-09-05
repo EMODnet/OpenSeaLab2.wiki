@@ -4,15 +4,17 @@
 * **Description:** Visualisation of polar bear and how the impact of your daily activities influence its life of polar bear, for example today you took the car, as a symbol of other species (polar bear as prototype).
 * **Data needed:** Arctic region/ Temperature data
 * **Coaching needed:** EMODnet Physics/ Copernicus
+* **Coaches involved:** They did not request suppport, Pascal will check
 1. Elle Wibisono
-2. Felipe, de Luca Lopes de Amorim 
-3. Jack, Farley
+2. Felipe de Luca Lopes de Amorim 
+3. Jack Farley
 4. Kanwal Shahzadi 
-5. Marlen, Kolbe
+5. Marlen Kolbe
 
 ### Table 4 - ILVO
 * **Description:** Show wider public information about stock status (multispecies / all years, status with traffic light colouring)
 * **Coaching needed:** ICES, EMODnet Human activities
+* **Coaches involved:** Carlos Pinto, Jaeyoon Park
 1. Bart Vanelslander
 2. Brahim Al Farisi
 3. Kevin Decoster
@@ -20,7 +22,9 @@
 
 ### Table 5 - TEAM 4
 * **Description:** Awareness of fish consumption through key species: status of stock, is it local? species that are more often fished illegally.
+* **Data needed: Fisheries
 * **Coaching needed:** ICES
+* **Coaches involved:** Carlos Pinto
 1. David Currie
 2. Ibrahim Umar
 3. Jordan Moss
@@ -30,6 +34,7 @@
 * **Description:** Looking for safe places to dump ballast waters
 * **Data needed:** Invasive species, Sea currents, Vessel data
 * **Coaching needed:** Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
+* **Coaches involved:** Marco Alba, Jaeyoon Park
 1. Adrian Bumann
 2. Eddie Olsson
 3. Erik Geletti
@@ -39,17 +44,19 @@
 * **Description:** Algortihm to find oil spills from satellite images. Two main improvements to current solutions: open and update model algorithm
 * **Data needed:** Sentinel I / SAR / AIS
 * **Coaching needed:** Copernicus / Global Fishing Watch / EMODnet Human Activities
+* **Coaches involved:** Fabrice Messal, Charles Troupin, Remy, Pierre
 1. Claudia Meneses Moreno
-2. Luka, Riester
+2. Luka Riester
 3. Sergey Oreshkov
 4. Stanley Nmor
 5. Udari Ayeshya Herath Mudiyanselage
-6. Alexander, Galstyan
+6. Alexander Galstyan
 
 ### Table 9 - CHANGING SEAS
 * **Description:** Visual augmented reality tool, geolocated, shows historical evolution of the place (e.g. sea level rise, species decline)
-* **Data needed:** Ocean Literacy
+* **Data needed:** Ocean Literacy, Real-time sealevel data
 * **Coaching needed:** EMODnet Secretariat (EAS), Biology
+* **Coaches involved:** Lennert Schepers, Marco Alba
 1. Liudmila Vanina-Dart
 2. Nikola Pichler
 3. Noirin Burke
@@ -59,16 +66,18 @@
 
 ### Table 10 - DIGITAL TWIN NORTH SEA I (MSP)
 * **Description:** Suitability maps for wind farms; visualisation on how much energy would be produced.
-* **Coaching needed:**
+* **Coaching needed:** 
+* **Coaches involved:** Paula Oset
 1. Joan Staeb
 2. Jordan Maduro
 3. Kevin Hutchinson
-4. Magali, Goncalves
+4. Magali Goncalves
 5. Wilco Boode
 
 ### Table 11 - DIGITAL TWIN NORTH SEA II (MSP)
 * **Description:** 3d Visualisation tool (added feature to MSP game) for windfarm (also underwater)
 * **Coaching needed:**
+* **Coaches involved:** Paula Oset
 1. Joris Bolwerk 
 2. Josefine Wilms
 3. Petra Jeurissen
@@ -76,34 +85,38 @@
 5. Thiviya Nair
 
 ### Table 13 - PyFish
-* **Description:** Designate no-catch and catch areas for fisherman depending on vulterability and prediction on fishing grounds in real time, predict where not too fish after pollution, HAB event.
-* **Coaching needed:** EMODnet Human Activities, Chemistry / ICES
+* **Description:** Designate no-catch and catch areas for fisherman depending on vulnerability and prediction on fishing grounds in real time, predict where not too fish after pollution, HAB event.
+* **Coaching needed:** EMODnet Human Activities, Chemistry / ICES / Global fishing watch
+* **Coaches involved:** Jaeyoon Park, Paula Oset, Maria Eugenia Molina Jack
 1. Edward Clark
-2. Everardo, González Ávalos
+2. Everardo González Ávalos
 3. Evgeny Ivanov
 4. Pierrot Van der Aa
 5. Thomas Gardner
 
 ### Table 14 - OCEAN WIZARDS
 * **Description:** Impact on vessel traffic on some key species
-* **Coaching needed:** EMODnet Human Activities
+* **Coaching needed:** EMODnet Human Activities, Biology	
+* **Coaches involved:** Bart Vanhoorne, Alessandro Pititto
 1. Christopher Ryan
 2. Gizem Poffyn
 3. Lisanne van Harten
 4. Tomasz Sapalski
 
 ### Table 16 - FINDING DEMO
-* **Description:** Tool to report invasives by divers in locations where they have not been sited yet.
+* **Description:** Tool to report invasives species by divers in locations where they have not been cited yet.
 * **Coaching needed:** EMODnet Physics, EMODnet Biology
-1. Jelle, Rondelez
-2. Jonas, Lescroat
-3. Pieter, Provoost
-4. Ruben, Perez Perez
-5. Salvador, Fernandez
+* **Coaches involved:** Lennert Schepers
+1. Jelle Rondelez
+2. Jonas Lescroat
+3. Pieter Provoost
+4. Ruben Perez Perez
+5. Salvador Fernandez
 
 ### Table 17 - I-FISH
-* **Description:** Stock assessment activities in Turkey, collecting data from six buoys. To improve scientifc advise thorugh visualisation tool. Possibility to include machine learning to provide forecast, depending on data. 
-* **Coaching needed:**
+* **Description:** Stock assessment activities in Turkey, collecting data from six buoys. To improve scientifc advice through a visualisation tool. Possibility to include machine learning to provide forecast, depending on data. 
+* **Coaching needed:** Combining Physics with Biology data
+* **Coaches involved:** Bart Vanhoorne, Marco Alba
 1. Macit Gençer
 2. Nazli Kasapoglu
 3. Ömer Tiryakioğlu 
@@ -112,15 +125,17 @@
 
 ### Table 19 - Ocean Ecology
 * **Description:** Using WoRMS, locations: overlay your own data and contextualize with existing web services from other projects / websites
-* **Coaching needed:** EMODnet Physics
+* **Coaching needed:** EMODnet Bathymetry, Biology	
+* **Coaches involved:** George Spoelstra
 1. Paul Williams
 2. Elliot Carter
 3. Joe Turner
 
 ### Table 20 - OVERLAP
-* **Description:** Predicting impact of human activities on the seabed (windfarms or acquaculture)
+* **Description:** Predicting impact of human activities on the seabed (wind farms or acquaculture)
 * **Data needed:** wind farms, aquaculture, bathymetry
 * **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
+* **Coaches involved:** Jordan Pinder, Alessandro Pititto, George Spoelstra
 1. Inne Withouck
 2. Johanne Vad
 3. Håvard Holm
