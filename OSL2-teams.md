@@ -42,16 +42,6 @@
 3. Erik Geletti
 4. João Fernandes
 
-### Table 7 - OVERLAP
-* **Description:** Model to predict the benthos changes on a site when building a windfarm or aquaculture site based on comparison with existing sites with similar parameters (depht, temperature...)
-* **Data needed:** 
-* **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
-1. Inne Withouck
-2. Johanne Vad
-3. Håvard Holm
-4. Steffen Hammerschmidt
-5. Michiel Matthijs
-
 ### Table 8 - OIL BUSTERS
 * **Description:** Algortihm to find oil spills from satellite images. Two main improvements to current solutions: open and update model algorithm
 * **Data needed:** Sentinel I / SAR / AIS
@@ -93,42 +83,53 @@
 5. Thiviya Nair
 
 ### Table 13 - PyFish
-* Description:
-* Coaching needed: EMODnet Human Activities, Chemistry / ICES
-1. Thomas Gardner
-2. Edward Clark
-3. Pierrot Van der Aa
-4. Everardo González
-5. Evgeny Ivanov
+* **Description:** Designate no-catch and catch areas for fisherman depending on vulterability and prediction on fishing grounds in real time, predict where not too fish after pollution, HAB event.
+* **Coaching needed:** EMODnet Human Activities, Chemistry / ICES
+1. Edward Clark
+2. Everardo, González Ávalos
+3. Evgeny Ivanov
+4. Pierrot Van der Aa
+5. Thomas Gardner
 
 ### Table 14 - OCEAN WIZARDS
-* Description:
-* Coaching needed: EMODnet Human Activities
-1. Gizem Poffyn
-2. Lisanne van Harten
-3. Tomasz Sapalski
-4. Chris ..?
+* **Description:** Impact on vessel traffic on some key species
+* **Coaching needed:** EMODnet Human Activities
+1. Christopher Ryan
+2. Gizem Poffyn
+3. Lisanne van Harten
+4. Tomasz Sapalski
 
 ### Table 16 - FINDING DEMO
-* Description: List of possible invasive species that divers could observe at a specific location
-* Coaching needed: EMODnet Physics, EMODnet Biology
-1. Ruben Perez Perez
-2. Pieter Provoost
-3. Salvador Fernandez
-4. Jonas Lescroart
-5. Jelle Rondelez
+* **Description:** Tool to report invasives by divers in locations where they have not been sited yet.
+* **Coaching needed:** EMODnet Physics, EMODnet Biology
+1. Jelle, Rondelez
+2. Jonas, Lescroat
+3. Pieter, Provoost
+4. Ruben, Perez Perez
+5. Salvador, Fernandez
 
 ### Table 17 - I-FISH
-* Description:
-* Coaching needed:
+* **Description:** Stock assessment activities in Turkey, collecting data from six buoys. To improve scientifc advise thorugh visualisation tool. Possibility to include machine learning to provide forecast, depending on data. 
+* **Coaching needed:**
 1. Macit Gençer
 2. Nazli Kasapoglu
 3. Ömer Tiryakioğlu 
 4. Alper Memİş
+5. Erdinç Veske
 
 ### Table 19 - Ocean Ecology
-* Description:
-* Coaching needed: EMODnet Physics
+* **Description:** Using WoRMS, locations: overlay your own data and contextualize with existing web services from other projects / websites
+* **Coaching needed:** EMODnet Physics
 1. Paul Williams
 2. Elliot Carter
 3. Joe Turner
+
+### Table 20 - OVERLAP
+* **Description:** Predicting impact of human activities on the seabed (windfarms or acquaculture)
+* **Data needed:** wind farms, aquaculture, bathymetry
+* **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
+1. Inne Withouck
+2. Johanne Vad
+3. Håvard Holm
+4. Steffen Hammerschmidt
+5. Michiel Matthijs
