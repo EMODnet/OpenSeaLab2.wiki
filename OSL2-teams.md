@@ -26,18 +26,21 @@
 4. Wim Allegaert
 
 ### Table 5 - TEAM 4
-* Description:
-* Coaching needed:
-1. Laurent
+* **Description: **Awareness of fish consumption through key species: status of stock, is it local? species that are more often fished illegally.
+* **Coaching needed:** ICES
+1. David Currie
+2. Ibrahim Umar
+3. Jordan Moss
+4. Laurent Dubroca
 
 ### Table 6 - ZEBRA MUSCLE
-* Description: Best spots to discharge ballast waters (related invasive species)
-* Data needed: Invasive species, Sea currents, Vessel data
-* Coaching needed: Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
-1. João Fernandes
-2. Erik Geletti
-3. Eddie Olsson
-4. Adrian Bumann
+* **Description:** Looking for safe places to dump ballast waters
+* **Data needed:** Invasive species, Sea currents, Vessel data
+* **Coaching needed:** Copernicus/ EMODnet Biology, Physics, Human Activities/ Global Fishing Watch
+1. Adrian Bumann
+2. Eddie Olsson
+3. Erik Geletti
+4. João Fernandes
 
 ### Table 7 - OVERLAP
 * Description: Model to predict the benthos changes on a site when building a windfarm or aquaculture site based on comparison with existing sites with similar parameters (depht, temperature...)
