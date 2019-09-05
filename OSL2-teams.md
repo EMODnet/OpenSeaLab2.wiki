@@ -134,7 +134,7 @@
 ### Table 20 - OVERLAP
 * **Description:** Predicting impact of human activities on the seabed (wind farms or acquaculture)
 * **Data needed:** wind farms, aquaculture, bathymetry
-* **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, ICES
+* **Coaching needed:** EMODnet Seabed Habitats, Bathymetry, Human Activities, Biology, ICES
 * **Coaches involved:** Jordan Pinder, Alessandro Pititto, George Spoelstra
 1. Inne Withouck
 2. Johanne Vad
