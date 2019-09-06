@@ -97,7 +97,7 @@
 ### Table 14 - OCEAN WIZARDS
 * **Description:** Impact on vessel traffic on some key species
 * **Coaching needed:** EMODnet Human Activities, Biology	
-* **Coaches involved:** Bart Vanhoorne, Alessandro Pititto
+* **Coaches involved:** Bart Vanhoorne, Alessandro Pititto, Tim Collart
 1. Christopher Ryan
 2. Gizem Poffyn
 3. Lisanne van Harten
