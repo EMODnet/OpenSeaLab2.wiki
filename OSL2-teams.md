@@ -141,3 +141,11 @@
 3. Håvard Holm
 4. Steffen Hammerschmidt
 5. Michiel Matthijs
+
+### Offsite - CODEFISH
+* **Description:** Provide the fishermen and fisheries with a tool for near-future decision support about where to move with regards to a ongoing fishing operation. It will combine data from all available data sources in the hackathon in order to determine which direction the vessel should move to optimize their current fishing route. The tool will also send data back from the vessels to shore to provide more real-time data for marine observation so that fishing fields can be closed on demand in order to support sustainable fishing.
+1. Bård Johan Hanssen
+2. Øystein Knutsen
+3. Per Gunnar Auran
+4. Peter Halland Haro
+5. Torbjørn Vallestad
