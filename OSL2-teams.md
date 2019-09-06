@@ -4,7 +4,7 @@
 * **Description:** Visualisation of polar bear and how the impact of your daily activities influence its life of polar bear, for example today you took the car, as a symbol of other species (polar bear as prototype).
 * **Data needed:** Arctic region/ Temperature data
 * **Coaching needed:** EMODnet Physics/ Copernicus
-* **Coaches involved:** They did not request suppport, Pascal will check
+* **Coaches involved:** They did not request suppport, Pascal Derycke will check
 1. Elle Wibisono
 2. Felipe de Luca Lopes de Amorim 
 3. Jack Farley
@@ -44,7 +44,7 @@
 * **Description:** Algortihm to find oil spills from satellite images. Two main improvements to current solutions: open and update model algorithm
 * **Data needed:** Sentinel I / SAR / AIS
 * **Coaching needed:** Copernicus / Global Fishing Watch / EMODnet Human Activities
-* **Coaches involved:** Fabrice Messal, Charles Troupin, Remy, Pierre
+* **Coaches involved:** Fabrice Messal, Charles Troupin, Rémy Vandepoel, Pierre Gronlier
 1. Claudia Meneses Moreno
 2. Luka Riester
 3. Sergey Oreshkov
